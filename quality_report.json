@@ -1,0 +1,122 @@
+{
+  "person_in_charge": "SL",
+  "date_quality_check": "2026-05-02 07:18:23",
+  "result": {
+    "customers": {
+      "missing_values": {
+        "customer_id": 0,
+        "first_name": 0,
+        "last_name": 0,
+        "email": 0,
+        "phone": 4,
+        "loyalty_points": 0,
+        "created_at": 0
+      },
+      "date_validity": {},
+      "numeric_validity": {
+        "loyalty_points": "Valid"
+      },
+      "negative_validity": {
+        "loyalty_points": "4 negatives found"
+      }
+    },
+    "employees": {
+      "missing_values": {
+        "employee_id": 0,
+        "first_name": 0,
+        "last_name": 0,
+        "hire_date": 0,
+        "role": 0,
+        "email": 0,
+        "created_at": 0
+      },
+      "date_validity": {
+        "hire_date": "Valid"
+      },
+      "numeric_validity": {},
+      "negative_validity": {}
+    },
+    "inventory_tracking": {
+      "missing_values": {
+        "tracking_id": 0,
+        "product_id": 0,
+        "quantity_change": 0,
+        "change_date": 0,
+        "reason": 0,
+        "created_at": 0
+      },
+      "date_validity": {
+        "change_date": "Valid"
+      },
+      "numeric_validity": {
+        "quantity_change": "Valid"
+      },
+      "negative_validity": {
+        "quantity_change": "No negatives"
+      }
+    },
+    "order_details": {
+      "missing_values": {
+        "order_detail_id": 0,
+        "order_id": 0,
+        "product_id": 0,
+        "quantity": 0,
+        "unit_price": 0,
+        "subtotal": 0,
+        "created_at": 0
+      },
+      "date_validity": {},
+      "numeric_validity": {
+        "unit_price": "Valid",
+        "quantity": "Valid",
+        "subtotal": "Valid"
+      },
+      "negative_validity": {
+        "unit_price": "No negatives",
+        "quantity": "No negatives",
+        "subtotal": "No negatives"
+      }
+    },
+    "orders": {
+      "missing_values": {
+        "order_id": 0,
+        "employee_id": 0,
+        "customer_id": 250,
+        "order_date": 0,
+        "total_amount": 0,
+        "payment_method": 0,
+        "order_status": 0,
+        "created_at": 0
+      },
+      "date_validity": {
+        "order_date": "Valid"
+      },
+      "numeric_validity": {
+        "total_amount": "Valid"
+      },
+      "negative_validity": {
+        "total_amount": "No negatives"
+      }
+    },
+    "products": {
+      "missing_values": {
+        "product_id": 0,
+        "product_name": 0,
+        "category": 0,
+        "unit_price": 0,
+        "cost_price": 0,
+        "in_stock": 0,
+        "created_at": 0
+      },
+      "date_validity": {},
+      "numeric_validity": {
+        "unit_price": "Invalid (54 errors)",
+        "cost_price": "Invalid (54 errors)"
+      },
+      "negative_validity": {
+        "unit_price": "No negatives",
+        "cost_price": "No negatives"
+      }
+    }
+  }
+}
